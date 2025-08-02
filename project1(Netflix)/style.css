@@ -1,0 +1,279 @@
+* {
+            padding: 0;
+            margin: 0;
+        }
+
+        header .bg {
+            height: 80vh;
+            width: 100vw;
+            background-image: url(imges/bg.jpg);
+            background-repeat: no-repeat;
+            background-size: max(740px 100vw);
+            object-fit: contain;
+            opacity: 0.3;
+            position: absolute;
+            /* top: 0px; */
+            box-sizing: border-box;
+            /* box-shadow: inset 38px 58px 111px 114px black; */
+
+        }
+
+        header {
+            position: relative;
+            top: 0px;
+            background-color: rgb(0, 0, 0);
+            height: 100vh;
+            box-sizing: border-box;
+        }
+
+
+        .logo img {
+            height: 80px;
+            width: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 500px;
+            /* max-width: 70vw; */
+            /* margin: auto; */
+            /* background-color: red; */
+        }
+
+        .button {
+
+            z-index: 10;
+        }
+
+        .b1 {
+            background: none;
+            border: 1px solid white;
+            color: aliceblue;
+            font-size: 18px;
+            height: 45px;
+            width: 150px;
+            border-radius: 7px;
+            gap: 23px;
+
+
+        }
+
+        .b2 {
+            border: none;
+            color: aliceblue;
+            font-size: 22px;
+            height: 45px;
+            width: 110px;
+            border-radius: 7px;
+            background-color: red;
+            margin: 15px;
+        }
+
+
+        .sec1 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 90px;
+            gap: 20px;
+            color: rgb(255, 255, 255);
+        }
+
+        .sec2 {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            padding-top: 50px;
+            position: relative;
+        }
+
+        .content1 {
+            max-width: fit-content;
+            font-size: 40px;
+            text-align: center;
+            margin: auto;
+            z-index: 10;
+        }
+
+        .content2 {
+            font-size: 30px;
+            font-weight: 100;
+            z-index: 10;
+
+        }
+
+        .content3 {
+            font-size: 20px;
+            z-index: 10;
+        }
+
+        .get {
+            padding: 15px 20px;
+            border: none;
+            color: aliceblue;
+            font-size: 22px;
+            border-radius: 5px;
+            background-color: red;
+            position: relative;
+        }
+
+        .mail input {
+            padding: 18px 150px;
+            padding-left: 20px;
+            background: none;
+            border: 1px solid white;
+            /* color: aliceblue; */
+            border-radius: 5px;
+            /* position:absolute; */
+            /* z-index: ; */
+
+        }
+
+        .seprate {
+            background-color: red;
+            height: 3px;
+            width: 100vw;
+            margin-top: 28px;
+        }
+
+
+        .list ul {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            list-style: none;
+            flex-wrap: wrap;
+            gap: 20px;
+            position: relative;
+
+        }
+
+        .list ul li img {
+            border-radius: 12px;
+            cursor: pointer;
+            /* padding:0px 40px; */
+
+
+        }
+
+        .ad {
+            background-color: rgb(22, 2, 2);
+            padding: 15px 50px;
+            margin: auto;
+
+        }
+
+        .trend {
+            color: white;
+            font-size: 30px;
+            padding: 10px 0px;
+
+        }
+
+
+        .count {
+            /* position: absolute; */
+            position: relative;
+            display: inline;
+            font-size: 130px;
+            font-weight: 700;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            top: -20px;
+            margin: 10px -50px;
+            color: rgb(204, 51, 51);
+
+
+        }
+
+        .fbox:hover {
+            background-color: rgb(255, 255, 255);
+            color: black;
+            /* transition: ; */
+
+        }
+
+        .fbox {
+            transition: all 0.5s ease-in;
+            display: flex;
+            align-items: center;
+            /* column-gap: 15px; */
+            justify-content: space-between;
+            height: 60px;
+            background-color: rgb(59, 58, 58);
+            max-width: 50vw;
+            margin: auto;
+            padding: 0px 12px;
+            margin-top: 10px;
+            border-radius: 5px;
+            color: aliceblue;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            cursor: pointer;
+        }
+
+        .faq {
+            background-color: black;
+        }
+
+        .hfaq {
+            color: aliceblue;
+            font-size: 40px;
+            text-align: center;
+        }
+
+        .contact>p,
+        .contact>a {
+            display: grid;
+            background-color: rgb(23, 7, 7);
+            padding: 12px;
+            color: aliceblue;
+            gap: 8px;
+
+        }
+
+        .contact>a:hover {
+            color: rgb(16, 132, 233);
+        }
+
+        @media screen and (max-Width: 1200px) {
+            .list ul {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                align-content: center;
+                justify-content: center;
+
+            }
+
+            .sec2 {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+
+            nav {
+                display: flex;
+                flex-direction: column;
+                gap: 6px;
+            }
+
+            .sec1 {
+                text-align: center;
+
+            }
+
+            .button {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+
+            }
+        }
